@@ -1,0 +1,20 @@
+{
+  "fullName": "Jane Doe",
+  "requestedCardTier": "GOLD_REWARDS",
+  "requestedCreditLimit": 6000.0,
+  "grossMonthlyIncome": 10000.0,
+  "totalMonthlyDebtPayments": 2500.0,
+  "creditScore": 720,
+  "internalBankingRelationshipScore": 0.6,
+  "bureauHistory": {
+    "delinquenciesInLast24Months": 0,
+    "bankruptcyFiledYearsAgo": null,
+    "recentDefaultsMonthsAgo": null,
+    "averageAccountAgeMonths": 60,
+    "totalCreditInquiriesLast12Months": 2,
+    "openAccounts": 5
+  },
+  "conflictingData": false,
+  "addressMismatch": false,
+  "thinFile": false
+}

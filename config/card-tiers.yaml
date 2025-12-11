@@ -1,0 +1,7 @@
+tiers:
+  STANDARD_BLUE:
+    mcpl: 500.00
+  GOLD_REWARDS:
+    mcpl: 2500.00
+  PLATINUM_ELITE:
+    mcpl: 10000.00

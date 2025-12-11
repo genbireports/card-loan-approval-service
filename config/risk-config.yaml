@@ -1,0 +1,38 @@
+thresholds:
+  # Minimum score per tier for automatic approval
+  minScoreByTier:
+    STANDARD_BLUE: 660
+    GOLD_REWARDS: 700
+    PLATINUM_ELITE: 740
+  # Max DTI for auto-approval per tier
+  maxDtiByTier:
+    STANDARD_BLUE: 0.35
+    GOLD_REWARDS: 0.33
+    PLATINUM_ELITE: 0.30
+
+declineRules:
+  minScoreAbsolute: 580
+  maxDtiAbsolute: 0.40
+  disqualifiers:
+    bankruptcyLookbackYears: 7
+    recentDefaultLookbackMonths: 24
+
+riskMultipliers:
+  # Score-driven multipliers example
+  # Higher score => higher multiplier used in credit limit formula
+  # ranges are inclusive of min, exclusive of max
+  - range: { min: 740, max: 900 }
+    multiplier: 0.15
+  - range: { min: 700, max: 740 }
+    multiplier: 0.12
+  - range: { min: 660, max: 700 }
+    multiplier: 0.10
+  - range: { min: 580, max: 660 }
+    multiplier: 0.07
+  - range: { min: 0, max: 580 }
+    multiplier: 0.05
+
+manualReviewTriggers:
+  thinFileAccountsMax: 2
+  highRequestedLimitMultiplier: 1.5  # if requested limit > 1.5x computed, refer
+  conflictingDataTolerance: 0        # any conflict -> refer
